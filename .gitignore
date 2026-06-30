@@ -1,0 +1,21 @@
+# 密钥与本地配置（绝不上传）
+.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+package-lock.json
+
+# 运行产物 / 日志
+streamlit.log
+streamlit.err.log
+*.pdf
+辩论记录.md
+
+# 系统
+.DS_Store
+Thumbs.db
